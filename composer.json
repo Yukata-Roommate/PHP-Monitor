@@ -1,0 +1,27 @@
+{
+    "name": "yukata-roommate/monitor",
+    "description": "Easy to monitoring of your server resources in PHP",
+    "version": "1.0.0",
+    "keywords": [
+        "yukata-roommate",
+        "php",
+        "package",
+        "monitor",
+        "php-monitor"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Yukata Roommate"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "YukataRm\\Monitor\\": "src"
+        }
+    },
+    "require": {
+        "php": ">=8.3.0",
+        "yukata-roommate/proxy": "^1.0.0"
+    }
+}
